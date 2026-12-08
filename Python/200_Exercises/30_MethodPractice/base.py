@@ -2,14 +2,39 @@
 # This method should return the largest of 3 integers
 def largestOfThree(x, y, z):
     # Code here
+    if(x > y and x > z):
+        return x
+    elif(y > z and y > x):
+        return y
+    elif(z > x and z > y):
+        return z
+    else:
+        return x
+        return y
+        return z
+        print("They are all the same")
+
 
 # This method should combine all the words in the list into a sentence with spaces between
 def formSentence(wordList):
     # Code here
+    sent = ""
+    for i in range(0, len(wordList)):    
+        sent = sent + " " + wordList[i]
+    return sent
+        
+
+
+
 
 # This method should combine all the words in the list in reverse into a sentence with spaces between
 def reverseSentence(wordList):
     # Code here
+    sent = ""
+    for i in range(len(wordList)-1, -1, -1):
+        sent = sent + " " + wordList[i]
+    return sent
+
 
 #--------------Code--------------
 a = int(input("Enter a number: "))
